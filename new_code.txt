@@ -1,0 +1,11 @@
+void main(){
+    int number;
+    int i;
+
+    number = 5;
+
+    repeat(number+5){
+        cout << 7;
+    }
+
+}
